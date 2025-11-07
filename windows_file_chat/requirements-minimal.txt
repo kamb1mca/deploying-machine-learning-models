@@ -1,0 +1,12 @@
+# Minimal requirements for basic functionality
+# (no document format support, simple mode only)
+
+numpy>=1.24.0
+torch>=2.0.0
+sentence-transformers>=2.2.0
+huggingface-hub>=0.20.0
+faiss-cpu>=1.7.4
+pywin32>=305; sys_platform == 'win32'
+
+# Install transformers with EmbeddingGemma support separately:
+# pip install git+https://github.com/huggingface/transformers@v4.56.0-Embedding-Gemma-preview

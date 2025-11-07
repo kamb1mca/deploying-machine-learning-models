@@ -1,0 +1,28 @@
+# Core dependencies
+numpy>=1.24.0
+torch>=2.0.0
+
+# EmbeddingGemma and sentence transformers
+sentence-transformers>=2.2.0
+# Install specific transformers version for EmbeddingGemma support:
+# git+https://github.com/huggingface/transformers@v4.56.0-Embedding-Gemma-preview
+
+# HuggingFace
+huggingface-hub>=0.20.0
+
+# Vector store
+faiss-cpu>=1.7.4  # Use faiss-gpu for GPU support
+
+# Windows-specific (only needed on Windows)
+pywin32>=305; sys_platform == 'win32'
+
+# Optional: Document processing
+PyPDF2>=3.0.0  # For PDF files
+python-docx>=1.1.0  # For Word documents
+openpyxl>=3.1.0  # For Excel files
+
+# Optional: LLM providers
+ollama>=0.1.0  # For Ollama (recommended for lightweight local LLM)
+# openai>=1.0.0  # For OpenAI API
+# transformers>=4.35.0  # For HuggingFace models
+# accelerate>=0.24.0  # For HuggingFace models
